@@ -19,7 +19,7 @@
 <body>
 
 <h1>🕊️ Whispr Privacy Policy</h1>
-<p class="updated">Last updated: 22 November 2026</p>
+<p class="updated">Last updated: [DATE TO BE SET WHEN PUBLISHED]</p>
 
 <p>Welcome to Whispr ("we", "us", "our"). This Privacy Policy explains how we collect, use, disclose, and protect your information when you use the Whispr mobile application (the "App").</p>
 
@@ -37,6 +37,7 @@
   <li>Bio, interests, and profile prompts</li>
   <li>Verification selfie (if you choose to verify your profile)</li>
   <li>Messages, images, and voice notes sent within the App</li>
+  <li>Your Discoverable setting: whether new people can find you in Find Chat. When it is off, you can't search for new people either</li>
   <li>Messages you send us through the in-app Contact Whispr form (Settings → Report a Problem or Send Feedback), including the type of request you select (problem, feedback, child safety concern, or other)</li>
 </ul>
 
@@ -44,6 +45,8 @@
 <ul>
   <li>Device identifiers (used for account security and abuse prevention)</li>
   <li>App usage data (features used, session length)</li>
+  <li>How new chats start: when a conversation gets its first message and its first reply, who sent the first message, and whether that message was typed or started from one of our suggested openers (and which kind of opener). This does not include the text of the message</li>
+  <li>A total count of live chats in which both people sent a message. This is a single number and does not identify anyone</li>
   <li>Firebase Cloud Messaging token (for push notifications)</li>
   <li>Approximate country/region derived from your device's SIM, network, or general location signals (used for regional matching, not precise GPS location)</li>
   <li>When you contact us through the in-app form: your account ID, app version, device model, Android version, and language/region setting, attached automatically to help us respond and fix issues. Your chats and encryption keys are never included.</li>
@@ -58,12 +61,13 @@
   <li>To send you notifications about matches, messages, and account activity</li>
   <li>To detect and prevent fraud, abuse, and violations of our Terms of Service</li>
   <li>To respond to messages you send us, troubleshoot problems you report, and investigate safety concerns, including child safety concerns</li>
+  <li>To understand how often new chats lead to a reply</li>
   <li>To improve and develop new features</li>
 </ul>
 <p>We collect and process only the data reasonably necessary for these stated purposes, and we do not use your data for purposes beyond what is described in this Policy.</p>
 
 <h2>3. Message Privacy and Encryption</h2>
-<p>Text messages sent between matched users are end-to-end encrypted. This means the content of your messages cannot be read by Whispr, our staff, or any third party in transit. Messages sent in random "ephemeral" chats are permanently deleted from our servers when either user ends the chat. Messages in ongoing conversations with mutually connected users ("Whispr'd" contacts) are retained until either user deletes the conversation.</p>
+<p>Text messages sent between matched users are end-to-end encrypted. This means the content of your messages cannot be read by Whispr, our staff, or any third party in transit. Messages sent in random "ephemeral" chats are permanently deleted from our servers when either user ends the chat. Messages in ongoing conversations are kept on our servers until the sender deletes the message, or until either person's account is deleted. Clearing or deleting a chat hides it for you only. It does not remove the messages from our servers or from the other person's chat.</p>
 <p>Photos and voice messages shared in chat are stored on our servers (Firebase Storage) but are not end-to-end encrypted, and access is restricted to the two participants in that conversation only. Photos and voice messages sent as "view once" media are permanently deleted after being viewed, or after their set timer expires, whichever comes first.</p>
 <P> Optional encrypted key backup. Whispr allows you to optionally back up your encryption key by setting a passphrase known only to you. If you choose to enable this feature, an encrypted copy of your key — protected by your passphrase — is stored in our systems so you can recover access to your message history after reinstalling the app or switching devices. We never see, store, or have any way to recover your passphrase; if you forget it, the backup cannot be decrypted or recovered by us or anyone else. This feature is off by default and entirely optional.</P>
 <h2>4. Profile Gallery and the "Whispr" Feature</h2>
@@ -73,16 +77,19 @@
 <p>We do not sell your personal information. We may share information with:</p>
 <ul>
   <li><strong>Service providers:</strong> Google Firebase (authentication, database, storage, cloud functions, crash reporting)</li>
-  <li><strong>Other users:</strong> your profile information (username, age, gender, bio, interests) is visible to users you are matched or connected with, in accordance with the app's privacy features described above</li>
+  <li><strong>Other users:</strong> your profile information (username, profile picture, age, gender, bio, interests) is visible to users you are matched or connected with, in accordance with the app's privacy features described above</li>
   <li><strong>Legal authorities:</strong> where required by law, to protect our rights, to protect the safety of our users, or to comply with child safety reporting obligations described in our Terms of Service and <a href="/child-safety.html">Child Safety Standards</a>. This may include information from user reports and Contact Whispr messages that raise a child safety concern.</li>
 </ul>
 
 <h2>6. Data Retention</h2>
 <ul>
   <li>Ephemeral (random stranger) chat messages: deleted immediately when the chat ends</li>
-  <li>Persistent conversation messages: retained until you or the other user deletes the conversation</li>
-  <li>Profile data: retained until you delete your account</li>
-  <li>Report and moderation records: retained for up to 12 months for safety purposes, even after account deletion</li>
+  <li>Persistent conversation messages: retained until the sender deletes the message, or until your account or the other person's account is deleted. Clearing or deleting a chat only hides it for you</li>
+  <li>Photos and voice messages in persistent conversations: "view once" items are deleted as described in section 3. Other files are not automatically deleted from our storage, including when the message or an account is deleted</li>
+  <li>How new chats start (first message and first reply details): kept with the conversation, and deleted when either person's account is deleted. The total count of live chats is kept</li>
+  <li>Profile data, including your Discoverable setting: retained until your account is deleted. When you ask us to delete your account, you have 30 days to restore it by logging in. After that it is permanently deleted</li>
+  <li>Reports about an account, and any screenshots attached to them: retained until the reported account is deleted</li>
+  <li>Records of moderation actions, and device identifiers used to prevent abuse: retained for safety purposes, even after account deletion, with no fixed end date</li>
   <li>Messages sent through the in-app Contact Whispr form, with the details attached to them: retained for up to 12 months after the matter is resolved, even after account deletion, or longer where required by law (for example, child safety concerns reported to authorities)</li>
 </ul>
 
